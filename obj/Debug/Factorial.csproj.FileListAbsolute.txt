@@ -1,0 +1,7 @@
+J:\New folder\Factorial\Factorial\bin\Debug\Factorial.exe.config
+J:\New folder\Factorial\Factorial\bin\Debug\Factorial.exe
+J:\New folder\Factorial\Factorial\bin\Debug\Factorial.pdb
+J:\New folder\Factorial\Factorial\obj\Debug\Factorial.csproj.AssemblyReference.cache
+J:\New folder\Factorial\Factorial\obj\Debug\Factorial.csproj.CoreCompileInputs.cache
+J:\New folder\Factorial\Factorial\obj\Debug\Factorial.exe
+J:\New folder\Factorial\Factorial\obj\Debug\Factorial.pdb
